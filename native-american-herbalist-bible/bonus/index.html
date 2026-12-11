@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<title>Almost there… get your bonus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Source Sans 3', 'Source Sans Pro', Helvetica, Arial, sans-serif; background: #FFFFFF; color: #2A353C; padding: 20px 16px 60px; }
+  .wrap { max-width: 800px; margin: 0 auto; text-align: center; }
+  h1 { color: #195ACA; font-size: 30px; font-weight: 700; margin-top: 8px; letter-spacing: 0.5px; }
+  .sub { color: #2A353C; font-size: 18px; font-weight: 700; margin: 12px 0 24px; }
+  .card { background: #FFFFFF; border: 1px solid #DCE3E8; border-radius: 4px; padding: 20px 22px 18px; text-align: left; max-width: 800px; margin: 0 auto; }
+  label { display: block; font-size: 13px; font-weight: 600; color: #3F505A; margin: 0 0 6px; }
+  input[type=text], input[type=email] { width: 100%; height: 42px; border: 1px solid #C9D3DA; border-radius: 3px; padding: 0 12px; font-size: 16px; font-family: inherit; color: #2A353C; margin-bottom: 16px; }
+  input:focus { outline: 2px solid #195ACA; outline-offset: 1px; }
+  .btn { width: 100%; height: 44px; border: 0; border-radius: 3px; background: #38C54D; color: #FFFFFF; font-size: 15px; font-weight: 700; letter-spacing: 0.5px; text-transform: uppercase; cursor: pointer; font-family: inherit; }
+  .btn:hover { background: #2FB243; }
+  .privacy { font-size: 12px; color: #3F505A; margin-top: 10px; }
+  .privacy a { color: #195ACA; }
+  @media (max-width: 480px) { h1 { font-size: 24px; } .sub { font-size: 16px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>ALMOST THERE...</h1>
+  <p class="sub">Leave your name and email to get the Bonus</p>
+  <div class="card">
+    <form method="post" accept-charset="UTF-8" action="https://www.aweber.com/scripts/addlead.pl">
+      <input type="hidden" name="meta_web_form_id" value="">
+      <input type="hidden" name="meta_split_id" value="">
+      <input type="hidden" name="listname" value="awlist6757918">
+      <input type="hidden" name="redirect" value="https://gift.oshapublishing.com/native-american-herbalist-bible/thank-you/">
+      <input type="hidden" name="meta_adtracking" value="gift-bonus-page">
+      <input type="hidden" name="meta_message" value="1">
+      <input type="hidden" name="meta_required" value="email">
+      <input type="hidden" name="meta_tooltip" value="">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" autocomplete="name">
+      <label for="email">Email <span aria-hidden="true">*</span></label>
+      <input type="email" id="email" name="email" maxlength="300" autocomplete="email" required>
+      <button class="btn" type="submit">Send me the bonus</button>
+      <p class="privacy">We respect your <a href="https://www.aweber.com/permission.htm" target="_blank" rel="noopener">email privacy</a>.</p>
+    </form>
+  </div>
+</div>
+</body>
+</html>
